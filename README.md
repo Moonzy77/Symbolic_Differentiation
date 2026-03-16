@@ -1,6 +1,6 @@
 # Symbolic Differentiation in C++
 
-This project is a fresh C++ implementation of a symbolic differentiator. It can parse algebraic expressions, evaluate them for concrete variable values, compute derivatives, and simplify the resulting expression tree.
+This project is a C++ implementation of a symbolic differentiator. It can parse algebraic expressions, evaluate them for concrete variable values, compute derivatives, and simplify the resulting expression tree.
 
 ## Features
 
